@@ -8,6 +8,8 @@ Based on PS3RPD by zorua98741
 ![](https://realdanyx.alwaysdata.net/legacy/Image.PNG)
 ![](https://realdanyx.alwaysdata.net/legacy/profile.PNG)
 
-Any bugs or issues:
+# Any bugs or issues:
+
 ![](https://dcbadge.limes.pink/api/shield/670087865757073408)
+
 ![](https://realdanyx.alwaysdata.net/images.jpg)
