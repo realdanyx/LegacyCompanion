@@ -1,4 +1,6 @@
 # LegacyCompanion
+![](https://realdanyx.alwaysdata.net/images.jpg)
+
 # Your Minecraft Legacy on PS3 now has a Discord Presence!
 
 
